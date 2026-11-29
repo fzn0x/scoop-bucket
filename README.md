@@ -31,3 +31,18 @@ This installs FastEmu on Windows x64 from its portable zip, with a Start menu sh
 Update it with `scoop update fastemu`, and remove it with `scoop uninstall fastemu`.
 
 `bucket/fastemu.json` is written for each FastEmu release from [`packaging/scoop/fastemu.json.in`](https://github.com/fzn0x/FastEmu/blob/main/packaging/scoop/fastemu.json.in). Change the template there, not the manifest here. Problems go to [FastEmu's issues](https://github.com/fzn0x/FastEmu/issues).
+
+## Nether
+
+[Nether](https://github.com/fzn0x/nether) keeps your notes as Markdown files in folders you own, with databases, and works offline.
+
+```powershell
+scoop bucket add fzn0x https://github.com/fzn0x/scoop-bucket
+scoop install fzn0x/nether
+```
+
+This installs Nether on Windows x64 and Arm64 from its portable zip, with a Start menu shortcut. Its settings stay in `%APPDATA%\Nether` when you uninstall it, and your vaults are folders you chose.
+
+Nether updates itself, asking first, and `scoop update nether` updates it too. Remove it with `scoop uninstall nether`.
+
+`bucket/nether.json` is written for each Nether release from [`apps/desktop/packaging/scoop/nether.json.in`](https://github.com/fzn0x/nether/blob/main/apps/desktop/packaging/scoop/nether.json.in). Change the template there, not the manifest here. Problems go to [Nether's issues](https://github.com/fzn0x/nether/issues).
