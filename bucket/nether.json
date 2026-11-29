@@ -1,0 +1,47 @@
+{
+    "version": "0.2.1",
+    "description": "Markdown notes with databases, offline first",
+    "homepage": "https://fzn0x.github.io/nether/",
+    "license": "AGPL-3.0-or-later",
+    "notes": [
+        "Nether keeps its settings in %APPDATA%\\Nether, which uninstalling leaves. Your vaults are the folders you chose.",
+        "Nether updates itself, asking first, and `scoop update nether` updates it too."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/fzn0x/nether/releases/download/v0.2.1/nether-0.2.1-windows-amd64-portable.zip",
+            "hash": "17a551c773a920ccfd29cca27bed7c0f0793215c864d90b05b964878ca16f2b2",
+            "extract_dir": "Nether"
+        },
+        "arm64": {
+            "url": "https://github.com/fzn0x/nether/releases/download/v0.2.1/nether-0.2.1-windows-arm64-portable.zip",
+            "hash": "fdf18aad600a21813fc19eef984cca518b5ff2328d0c84d1f602481ca6bc4b92",
+            "extract_dir": "Nether"
+        }
+    },
+    "shortcuts": [
+        [
+            "Nether.exe",
+            "Nether"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/fzn0x/nether"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/fzn0x/nether/releases/download/v$version/nether-$version-windows-amd64-portable.zip",
+                "extract_dir": "Nether"
+            },
+            "arm64": {
+                "url": "https://github.com/fzn0x/nether/releases/download/v$version/nether-$version-windows-arm64-portable.zip",
+                "extract_dir": "Nether"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/fzn0x/nether/releases/download/v$version/SHA256SUMS",
+            "regex": "$sha256\\s+\\*?$basename"
+        }
+    }
+}
