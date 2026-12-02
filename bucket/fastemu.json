@@ -1,14 +1,14 @@
 {
-    "version": "0.3.0",
+    "version": "0.3.1",
     "description": "Java ME emulator that runs many games at once in one window",
     "homepage": "https://fastemu.functionx.dev",
     "license": "GPL-3.0-or-later",
     "notes": "FastEmu keeps its library, saves and settings in %APPDATA%\\FastEmu, which uninstalling leaves.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/fzn0x/FastEmu/releases/download/v0.3.0/fastemu-0.3.0-windows-x64-portable.zip",
-            "hash": "9dab0ecad67944d46a5bde802c96feae588567f1142497ee3bd727ee583e39af",
-            "extract_dir": "fastemu-0.3.0-windows-x64"
+            "url": "https://github.com/fzn0x/FastEmu/releases/download/v0.3.1/fastemu-0.3.1-windows-x64-portable.zip",
+            "hash": "f4c8b5feaeed1f7456aaf10312ba4b707bdca8f42916fb8adeaea0aeb76be326",
+            "extract_dir": "fastemu-0.3.1-windows-x64"
         }
     },
     "bin": "fastemu.com",
