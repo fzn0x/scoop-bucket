@@ -1,5 +1,5 @@
 {
-    "version": "0.2.1",
+    "version": "0.3.0",
     "description": "Markdown notes with databases, offline first",
     "homepage": "https://fzn0x.github.io/nether/",
     "license": "AGPL-3.0-or-later",
@@ -9,13 +9,13 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/fzn0x/nether/releases/download/v0.2.1/nether-0.2.1-windows-amd64-portable.zip",
-            "hash": "17a551c773a920ccfd29cca27bed7c0f0793215c864d90b05b964878ca16f2b2",
+            "url": "https://github.com/fzn0x/nether/releases/download/v0.3.0/nether-0.3.0-windows-amd64-portable.zip",
+            "hash": "3d89207013c00d9e58b007b0b5dd907f3a9d9f6865746cf744fea481f0b23f60",
             "extract_dir": "Nether"
         },
         "arm64": {
-            "url": "https://github.com/fzn0x/nether/releases/download/v0.2.1/nether-0.2.1-windows-arm64-portable.zip",
-            "hash": "fdf18aad600a21813fc19eef984cca518b5ff2328d0c84d1f602481ca6bc4b92",
+            "url": "https://github.com/fzn0x/nether/releases/download/v0.3.0/nether-0.3.0-windows-arm64-portable.zip",
+            "hash": "623fe2d59cb42c95ba8b351ee82ef5eaf6209c5549c6ee69e524095724c57cd4",
             "extract_dir": "Nether"
         }
     },
