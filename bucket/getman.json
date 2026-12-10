@@ -1,18 +1,18 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Open-source Postman alternative written in Rust",
   "homepage": "https://fzn0x.github.io/getman/",
   "license": "MIT|GPL-3.0-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/fzn0x/getman/releases/download/v0.4.1/getman-v0.4.1-x86_64-pc-windows-msvc.zip",
-      "hash": "8cc7296fbbf32ba33030a295c75469dbfac866b85e7af7a6d7d8f8e417957745",
-      "extract_dir": "getman-v0.4.1-x86_64-pc-windows-msvc"
+      "url": "https://github.com/fzn0x/getman/releases/download/v0.4.2/getman-v0.4.2-x86_64-pc-windows-msvc.zip",
+      "hash": "bb54418bf8a0e681920557c5a6634c73339089fab04be201414883fafad4de1e",
+      "extract_dir": "getman-v0.4.2-x86_64-pc-windows-msvc"
     },
     "arm64": {
-      "url": "https://github.com/fzn0x/getman/releases/download/v0.4.1/getman-v0.4.1-aarch64-pc-windows-msvc.zip",
-      "hash": "ce8ef288d764ff73f8ccb7be4e55178f1358b7818b6db0d64d9778cd73c09c14",
-      "extract_dir": "getman-v0.4.1-aarch64-pc-windows-msvc"
+      "url": "https://github.com/fzn0x/getman/releases/download/v0.4.2/getman-v0.4.2-aarch64-pc-windows-msvc.zip",
+      "hash": "5c867257c58ecde27372fdd94a41575f96b14a797867ed75b338f7289bad19e4",
+      "extract_dir": "getman-v0.4.2-aarch64-pc-windows-msvc"
     }
   },
   "bin": "getman.exe",
